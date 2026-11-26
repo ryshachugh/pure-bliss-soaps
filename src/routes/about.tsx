@@ -40,15 +40,20 @@ function About() {
       <section className="mx-auto max-w-3xl px-6 py-20">
         <div className="space-y-6 text-base leading-relaxed text-muted-foreground">
           <p>
-            In 2021, after years of reactive skin and bars that left a film, the founder
-            spent a winter learning to make soap the way her grandmother had — cold-pressed,
-            slow-cured, with oils and butters you could trace back to a tree.
+            I have always preferred natural products, particularly when it comes to skincare,
+            which inspired me to experiment with making my own soaps using natural ingredients.
+            While developing my products, I began thinking about how I could extend this
+            philosophy beyond the soap itself. Growing up around my father's garment
+            manufacturing business, I had noticed how leftover pieces of fabric were often
+            discarded despite being perfectly usable. This inspired me to repurpose these
+            fabric scraps as packaging for my handmade soaps.
           </p>
           <p>
-            The first batch was uneven. The second was better. The fifth was given to friends
-            and family, who came back asking for more — and that was the beginning of Ayura
-            Naturals: a workshop kitchen built around the simple idea that soap can be both
-            ordinary and exceptional.
+            What began as a personal interest in natural skincare gradually evolved into a
+            business rooted in sustainability and resourcefulness. I became interested in how
+            materials considered waste in one industry could create value in another, allowing
+            me to incorporate environmentally conscious choices into both my product and its
+            packaging.
           </p>
         </div>
       </section>
